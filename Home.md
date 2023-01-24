@@ -6,7 +6,7 @@
 
 3. [Git Guide](https://github.com/sadikibra/TP2-Sadik/wiki#git-guide)
 
-4. [User Guide **Python**](https://github.com/sadikibra/TP2-Sadik/wiki#user-guide-python)
+4. [User Guide Python](https://github.com/sadikibra/TP2-Sadik/wiki#user-guide-python)
 
 5. [Cheat Sheets](https://github.com/sadikibra/TP2-Sadik/wiki#cheat-sheets)
 
