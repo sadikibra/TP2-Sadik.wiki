@@ -58,5 +58,5 @@ Agradecemos imenso pelo tempo disponibilizado para ler a nossa wiki.
 
 
 **Sadik Guerreiro Ibrahim**
-**Daniel José Figueira Silva**
+
 
