@@ -1,3 +1,15 @@
+# Índice
+
+1. [Introdução ao Projeto](https://github.com/sadikibra/TP2-Sadik/wiki#introdu%C3%A7%C3%A3o-ao-projeto)
+
+2. [Objetivos do Projeto](https://github.com/sadikibra/TP2-Sadik/wiki#objetivos-do-nosso-projeto)
+
+3. [Git Guide](https://github.com/sadikibra/TP2-Sadik/wiki#git-guide)
+
+4. [User Guide **Python**]
+
+5. [Cheat Sheets]
+
 # Introdução ao Projeto
 
 O projeto _Espetacular_ é um software cujo propósito é gerir e guardar localmente qualquer criação de espetáculos, clientes e bilhetes de modo a facilitar o acesso de tais dados. O mesmo foi hospedado no [**Github**](https://github.com/sadikibra/TP2-Sadik.git).
@@ -29,7 +41,7 @@ Na pasta **src**, estão 6 ficheiros executáveis .py:
 
 6.  **lotacao.py** contém a função que permite ver a lotação das salas de espétaculo (feature requesitada por um dos clientes do nosso Software).
 
-# Guia de utilização **Python**
+# User Guide **Python**
 
 Ao correr o código do executável **main.py** o utilizador terá acesso a todas as features do nosso menu,e o propósito deste guia é ajudar o utilizador a entender e facilitar o uso da nossa interface.
 Decidimos que para facilidade de criação de bilhetes incrementar um ID ao espetáculo e ao utilizador quando ambos sao registados, começando apartir do 0.
