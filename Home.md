@@ -1,13 +1,14 @@
 # Introdução ao Projeto
 
-O projeto _Espetacular_ é um software cujo propósito é gerir e guardar localmente qualquer criação de espetáculos, clientes e bilhetes de modo a facilitar o acesso de tais dados. O mesmo foi sediado no [**Github**](https://github.com/sadikibra/TP2-Sadik.git).
-É através do terminal que conseguem ter acesso ás diferentes features do nosso software, com um guia de utilização próximo do fim desta **Wiki**, a língua utilizada para a realização do software foi **Python**. Para correr o código basta possuir a extensão **Python** no vosso **SO** para executar e começar a trabalhar com o nosso Software.
+O projeto _Espetacular_ é um software cujo propósito é gerir e guardar localmente qualquer criação de espetáculos, clientes e bilhetes de modo a facilitar o acesso de tais dados. O mesmo foi hospedado no [**Github**](https://github.com/sadikibra/TP2-Sadik.git).
+É através do terminal que o utilizador consegue ter acesso ás diferentes features do nosso menu, com um guia de utilização próximo do fim desta **Wiki**.
+A língua utilizada para a realização do software foi **Python**,e para correr o código basta possuir a extensão **Python** no **SO** para executar e começar a trabalhar com o nosso **Software**.
 
 # Objetivos do nosso projeto
 
 * Trabalhar nas user stories defenidas no Trello;
 * Familiarizar-nos com o git e as suas várias utilizações;
-* Utilizar o Sphinx de modo a criar uma documentação detalhada do nosso código-fonte;
+* Utilizar o Sphinx de modo a criar uma documentação automática do nosso código-fonte;
 * Criar e escrever uma wiki com toda a informação do nosso projeto de forma legível e acessível a todos os interessados;
 * A criação de um software que deixe todos os incluidos orgulhosos.
 
@@ -28,7 +29,7 @@ Na pasta **src**, estão 6 ficheiros python:
 
 6.  **lotacao.py** contém a função que permite ver a lotação das salas de espétaculo (feature requesitada por um dos clientes do nosso Software).
 
-# Python Guide
+# Guia de utilização **Python**
 
 Ao correr o código do executável **main.py** o utilizador terá acesso a todas as features do nosso menu,e o propósito deste guia é ajudar o utilizador a entender e facilitar o uso da nossa interface.
 Decidimos que para facilidade de criação de bilhetes incrementar um ID ao espetáculo e ao utilizador quando ambos sao registados, começando apartir do 0.
