@@ -14,7 +14,7 @@ O projeto _Espetacular_ é um software cujo propósito é gerir e guardar localm
 # Git Guide
 Existem 3 arquivos principais no repositório, a pasta **src** contendo todo o código do projeto, a pasta **doc** contendo a documentação automática para projetos criados com sphinx e o arquivo **readme.md** , que contém o título, a versão e o autor do item.
 
-Na pasta **src**, estão 5 ficheiros python:
+Na pasta **src**, estão 6 ficheiros python:
 
 1.  **main.py** contém o código "essencial" do projeto, a interface de "menu" e importa o código dos outros ficheiros, sendo este o código utilizado para correr a nossa interface e software.
 
